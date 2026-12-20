@@ -1,0 +1,8 @@
+{
+  "appId": "com.ceefred.lumacutstudio",
+  "appName": "LumaCut Studio",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
