@@ -1,4 +1,4 @@
-herename: Web Build Check
+name: Web Build Check
 
 on:
   push:
